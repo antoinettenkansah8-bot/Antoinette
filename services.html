@@ -1,0 +1,36 @@
+ <main class="services-page">
+    <h1>Our Services</h1>
+    
+    <div class="services-grid">
+        <div class="service-card">
+            <h3>Sustainable Design Consultation</h3>
+            <p>Whole-system approach to eco-friendly building design.</p>
+        </div>
+        <div class="service-card">
+            <h3>Energy Efficiency Retrofitting</h3>
+            <p>Upgrade existing structures for better performance.</p>
+        </div>
+        <div class="service-card">
+            <h3>Green Material Sourcing</h3>
+            <p>Locally sourced, recycled, and low-impact materials.</p>
+        </div>
+    </div>
+
+    <!-- Interactive Calculator -->
+    <section class="calculator">
+        <h2>Energy Savings Estimator</h2>
+        <div class="calculator-container">
+            <label>Building Type:
+                <select id="building-type">
+                    <option value="residential">Residential</option>
+                    <option value="commercial">Commercial</option>
+                </select>
+            </label>
+            <label>Current Monthly Energy Bill ($):
+                <input type="number" id="energy-bill" placeholder="500">
+            </label>
+            <button onclick="calculateSavings()">Calculate Savings</button>
+            <div id="result"></div>
+        </div>
+    </section>
+</main>
